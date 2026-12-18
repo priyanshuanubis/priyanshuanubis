@@ -1,4 +1,11 @@
-# Hi, I'm Priyanshu Raj 👋
+# Hi, I'm Priyanshu Raj
+
+<p>
+  <a href="https://priyanshuanubis.me"><img src="assets/pill-portfolio.svg" alt="Portfolio — priyanshuanubis.me" /></a>
+  <a href="https://drive.google.com/file/d/1M38miIm81BJ5XKz6x3TDwF-pF__7wd2B/view?usp=drive_link"><img src="assets/pill-resume.svg" alt="Resume PDF" /></a>
+  <a href="https://linkedin.com/in/priyanshu-raj-05633831b"><img src="assets/pill-linkedin.svg" alt="LinkedIn" /></a>
+  <a href="mailto:priyanshuanubis33@gmail.com"><img src="assets/pill-email.svg" alt="Email" /></a>
+</p>
 
 ## About Me
 
@@ -81,16 +88,16 @@ Multi-role campus recruitment platform (Admin, Recruiter, Student) built with **
 ## GitHub Stats & Activity
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=priyanshuanubis&theme=tokyonight&hide_border=true" alt="Priyanshu Raj GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=priyanshuanubis&background=171d25&border=26303d&stroke=26303d&ring=10b981&fire=10b981&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=38bdf8&sideLabels=94a3b8&dates=94a3b8&border_radius=12" alt="Priyanshu Raj GitHub Streak" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=priyanshuanubis&show_icons=true&theme=tokyonight&hide_border=true" alt="Priyanshu Raj GitHub Stats" height="175" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshuanubis&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Most Used Languages" height="175" />
+  <img src="https://github-readme-stats.vercel.app/api?username=priyanshuanubis&show_icons=true&hide_rank=true&bg_color=171d25&title_color=10b981&icon_color=38bdf8&text_color=e2e8f0&border_color=26303d&border_radius=12" alt="Priyanshu Raj GitHub Stats" height="175" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshuanubis&layout=compact&langs_count=6&bg_color=171d25&title_color=10b981&text_color=e2e8f0&border_color=26303d&border_radius=12" alt="Most Used Languages" height="175" />
 </div>
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=priyanshuanubis&theme=tokyonight" alt="Priyanshu Raj Profile Summary" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=priyanshuanubis&theme=github_dark" alt="Priyanshu Raj Profile Summary" />
 </div>
 
 ---
@@ -147,13 +154,14 @@ DVC · MLflow
 
 ## Connect with Me
 
-<div align="center">
-  <a href="https://linkedin.com/in/priyanshu-raj-05633831b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://priyanshuanubis.me"><img src="https://img.shields.io/badge/Portfolio-priyanshuanubis.me-181717?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:priyanshuanubis33@gmail.com"><img src="https://img.shields.io/badge/Email-priyanshuanubis33%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=priyanshuanubis&color=0e75b6&style=for-the-badge" alt="Profile Views" />
-</div>
+<p align="center">
+  <a href="https://priyanshuanubis.me"><img src="assets/card-portfolio.svg" alt="Portfolio — priyanshuanubis.me" /></a>
+  <a href="https://drive.google.com/file/d/1M38miIm81BJ5XKz6x3TDwF-pF__7wd2B/view?usp=drive_link"><img src="assets/card-resume.svg" alt="Resume / CV (PDF)" /></a>
+  <a href="https://linkedin.com/in/priyanshu-raj-05633831b"><img src="assets/card-linkedin.svg" alt="LinkedIn — Priyanshu Raj" /></a>
+  <a href="mailto:priyanshuanubis33@gmail.com"><img src="assets/card-email.svg" alt="Email — priyanshuanubis33@gmail.com" /></a>
+  <a href="https://www.instagram.com/priyanshuanubis"><img src="assets/card-instagram.svg" alt="Instagram — @priyanshuanubis" /></a>
+</p>
 
 <p align="center">
-  <sub>Priyanshu Raj · New Delhi, India</sub>
+  <sub>Priyanshu Raj · New Delhi, India · <a href="https://priyanshuanubis.me">priyanshuanubis.me</a></sub>
 </p>
