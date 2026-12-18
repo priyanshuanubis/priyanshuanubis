@@ -2,7 +2,7 @@
 
 <p>
   <a href="https://priyanshuanubis.me"><img src="assets/pill-portfolio.svg" alt="Portfolio — priyanshuanubis.me" /></a>
-  <a href="https://drive.google.com/file/d/1M38miIm81BJ5XKz6x3TDwF-pF__7wd2B/view?usp=drive_link"><img src="assets/pill-resume.svg" alt="Resume PDF" /></a>
+  <a href="https://drive.google.com/file/d/195bLPZvpuSJK66xVGKMDRFS1dJzoqIb-/view?usp=sharing"><img src="assets/pill-resume.svg" alt="Resume PDF" /></a>
   <a href="https://linkedin.com/in/priyanshu-raj-05633831b"><img src="assets/pill-linkedin.svg" alt="LinkedIn" /></a>
   <a href="mailto:priyanshuanubis33@gmail.com"><img src="assets/pill-email.svg" alt="Email" /></a>
 </p>
@@ -156,7 +156,7 @@ DVC · MLflow
 
 <p align="center">
   <a href="https://priyanshuanubis.me"><img src="assets/card-portfolio.svg" alt="Portfolio — priyanshuanubis.me" /></a>
-  <a href="https://drive.google.com/file/d/1M38miIm81BJ5XKz6x3TDwF-pF__7wd2B/view?usp=drive_link"><img src="assets/card-resume.svg" alt="Resume / CV (PDF)" /></a>
+  <a href="https://drive.google.com/file/d/195bLPZvpuSJK66xVGKMDRFS1dJzoqIb-/view?usp=sharing"><img src="assets/card-resume.svg" alt="Resume / CV (PDF)" /></a>
   <a href="https://linkedin.com/in/priyanshu-raj-05633831b"><img src="assets/card-linkedin.svg" alt="LinkedIn — Priyanshu Raj" /></a>
   <a href="mailto:priyanshuanubis33@gmail.com"><img src="assets/card-email.svg" alt="Email — priyanshuanubis33@gmail.com" /></a>
   <a href="https://www.instagram.com/priyanshuanubis"><img src="assets/card-instagram.svg" alt="Instagram — @priyanshuanubis" /></a>
