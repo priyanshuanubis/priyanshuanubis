@@ -12,7 +12,7 @@
 - **Data Science & ML Engineering undergrad** pursuing a **BS in Data Science & Applications at IIT Madras** (`2024–Present`), building across **Computer Vision, Applied NLP, Competitive AI, and MLOps/Cloud Systems**.
 - Recently engineered competitive and applied ML systems spanning **18-model LLM authorship attribution**, **real-time dual-speed VLM gaming agents**, **verifiable quantum circuit compilation**, and **10 Hz NFL Combine biomechanics**, alongside **lightweight multimodal computer vision** and **classical CPU-only edge safety systems**.
 - I build end-to-end: data ingestion and leak-free cross-validation, feature & model engineering, containerized APIs, CI/CD automation, and interactive dashboards.
-- **Head of Cultural Events, Paradox @ IIT Madras** (2 years — led a 30-member team organizing 50+ events for 5,000+ attendees), former **Web Designer @ Gotech Digi** (`10+` client sites), and collegiate **Football Team Captain**.
+- **Head of Cultural Events, Paradox @ IIT Madras** (2 years — led a 30-member team organizing 50+ events for 5,000+ attendees), former **Web Designer @ Gotech Digi** (`10+` client sites).
 
 ---
 
